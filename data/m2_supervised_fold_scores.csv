@@ -1,0 +1,41 @@
+algorithm,version,fold,balanced_accuracy
+Logistic Regression,Baseline,1,0.8197180439772864
+Logistic Regression,Tuned (selection folds),1,0.813283420925456
+Logistic Regression,Baseline,2,0.7962678948290706
+Logistic Regression,Tuned (selection folds),2,0.809749110496522
+Logistic Regression,Baseline,3,0.7477723113178674
+Logistic Regression,Tuned (selection folds),3,0.7518872038930036
+Logistic Regression,Baseline,4,0.7783877043622391
+Logistic Regression,Tuned (selection folds),4,0.7962163791154976
+Logistic Regression,Baseline,5,0.907112664149242
+Logistic Regression,Tuned (selection folds),5,0.9127569268920788
+Decision Tree,Baseline,1,0.8182935393258427
+Decision Tree,Tuned (selection folds),1,0.8521244865289356
+Decision Tree,Baseline,2,0.8852479562371908
+Decision Tree,Tuned (selection folds),2,0.8772934713873206
+Decision Tree,Baseline,3,0.7098040490910204
+Decision Tree,Tuned (selection folds),3,0.7254751484360653
+Decision Tree,Baseline,4,0.7786672191667294
+Decision Tree,Tuned (selection folds),4,0.8020213968206134
+Decision Tree,Baseline,5,0.907717886577155
+Decision Tree,Tuned (selection folds),5,0.9337784348323717
+Random Forest,Baseline,1,0.7871541621360396
+Random Forest,Tuned (selection folds),1,0.8601217983568925
+Random Forest,Baseline,2,0.8981908984937488
+Random Forest,Tuned (selection folds),2,0.906189953753438
+Random Forest,Baseline,3,0.7651550162208484
+Random Forest,Tuned (selection folds),3,0.7462998102466794
+Random Forest,Baseline,4,0.7797540119038651
+Random Forest,Tuned (selection folds),4,0.7971310178557975
+Random Forest,Baseline,5,0.9233903728014081
+Random Forest,Tuned (selection folds),5,0.9197425636979264
+SVM,Baseline,1,0.7352377068986348
+SVM,Tuned (selection folds),1,0.7793916878095928
+SVM,Baseline,2,0.8486072699290683
+SVM,Tuned (selection folds),2,0.8599411061080509
+SVM,Baseline,3,0.7486732570239334
+SVM,Tuned (selection folds),3,0.8026244108465447
+SVM,Baseline,4,0.7889489941987493
+SVM,Tuned (selection folds),4,0.8274440593686432
+SVM,Baseline,5,0.9305052046527558
+SVM,Tuned (selection folds),5,0.9308078158667124
